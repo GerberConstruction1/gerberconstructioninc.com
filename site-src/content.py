@@ -181,7 +181,7 @@ PROJECTS = [
     },
     {
         "slug": "route-140-charters-brook",
-        "opening": "Gerber Construction was CTDOT's prime contractor for the replacement of Bridge No. 02668, which carries Route 140 over Charters Brook in Ellington, Connecticut. We built it with the road live and the brook flowing.",
+        "opening": "Gerber Construction was CTDOT's prime contractor for the replacement of Bridge No. 02668, which carries Route 140 over Charters Brook in Ellington, Connecticut. We built it with the road closed and the brook flowing.",
         "facts_line": 'CTDOT · Ellington, CT · 2020–2021 · Prime contractor: cofferdam and water handling, excavation and sheeting, precast structure placement, roadway reconstruction; cast-in-place concrete and paving carried in our contract',
         "title": "Route 140 over Charters Brook",
         "town": "Ellington, Connecticut",
@@ -197,7 +197,7 @@ PROJECTS = [
         "gallery": [("route140-sheeting", "Sheeting and excavation, July 2021"), ("route140-pour", "Concrete, August 2021")],
         "paras": [
             "Bridge No. 02668 carries Route 140 over Charters Brook in Ellington, a few minutes from our shop. For CTDOT, Gerber replaced the structure as prime contractor.",
-            "We installed a cofferdam and handled the brook through the work, made the mass cut, set the sheeting and placed the new precast structure. As prime we also carried the cast-in-place concrete and the roadway rebuild and paving over the top. State bridge work on a live road, with the water running the whole time.",
+            "We installed a cofferdam and handled the brook through the work, made the mass cut, set the sheeting and placed the new precast structure. As prime we also carried the cast-in-place concrete and the roadway rebuild and paving over the top. State bridge work with the road closed and the water running the whole time.",
         ],
         "numbers": [],
         "scope": ["Cofferdam and water handling", "Mass excavation and sheeting", "Precast structure", "Cast-in-place concrete", "Roadway reconstruction and paving"],
@@ -337,5 +337,23 @@ SERVICES = [
         "photo": ("osgood-excavator", "Site work at Osgood Park, New Britain"),
         "aside_title": "What the package covers",
         "projects": ["bowers-elementary-school", "osgood-park", "route-140-charters-brook", "uconn-south-campus-infrastructure"],
+    },
+    {
+        "slug": "contaminated-soils",
+        "opening": 'Gerber Construction excavates, loads and manages contaminated and regulated soils in Connecticut and Massachusetts under the project\'s soil management plan, with HAZWOPER-trained crews.',
+        "facts_line": "Self-performed: excavation, handling, loading, trucking and disposal of contaminated and regulated soils · Managed under the project's soil management plan and state environmental rules · HAZWOPER-trained crews · Prequalified: CT DAS, CTDOT, MassDOT · Since 1984",
+        "home_pillar": "Earthwork",  # no pillar of its own: linked from the Earthwork card on the home page
+        "title": "Contaminated soil excavation contractor in Connecticut and Massachusetts",
+        "kicker": "Contaminated soils",
+        "schema_name": "Contaminated soil handling",
+        "h1": "Contaminated and regulated soils, handled by our own crews.",
+        "desc": "Gerber Construction excavates, loads and manages contaminated and regulated soils in Connecticut and Massachusetts under the project's soil management plan, with HAZWOPER-trained crews.",
+        "paras": [
+            "We handle contaminated and regulated soils as part of the earthwork on school, campus, municipal and private sites. The same crews and equipment that do the mass excavation dig, load and truck the regulated material, so it stays on the earthwork schedule instead of becoming a separate job.",
+            "We work as the prime contractor or as a subcontractor, on a full site package or the soils scope alone.",
+        ],
+        "related": ["earthwork", "underground-utilities", "site-work"],
+        "contact_line": True,  # "Send invitations to bid to estimating@gerber.build."
+        "projects": [],
     },
 ]
