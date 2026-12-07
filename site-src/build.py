@@ -462,7 +462,8 @@ def organization_jsonld():
                        "Underground utilities", "Storm drainage", "Sanitary sewer", "Water main",
                        "Electrical ductbank", "Contaminated soils", "Heavy civil construction"],
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [
-            svc("Underground utilities", "underground-utilities"), svc("Earthwork", "earthwork"), svc("Site work", "site-work")]},
+            svc("Underground utilities", "underground-utilities"), svc("Earthwork", "earthwork"), svc("Site work", "site-work"),
+            svc("Contaminated soil handling", "contaminated-soils")]},
         "sameAs": [
             "https://www.google.com/maps/place/?q=place_id:ChIJwVUw2hD35okRSR4f2bV_QRI",
             "https://www.linkedin.com/company/gerber-construction-inc",
@@ -473,7 +474,7 @@ def organization_jsonld():
 
 
 # Served at /llms.txt as plain text (same handoff). Exact approved text.
-LLMS_TXT = '# Gerber Construction Inc.\n\n> Heavy civil sitework contractor (site development, earthwork and underground utilities) based in Ellington, Connecticut, working for public and private owners across New England since 1984. Gerber Construction is not a general contractor or residential builder, and is not affiliated with Gerber Construction of Utah.\n\n## Key facts\n\n- Our crews self-perform excavation, mass grading, storm drainage, sanitary sewer, water main, electrical ductbank and controlled materials handling, including contaminated and regulated soils (HAZWOPER-trained crews).\n- When a contract includes site concrete, curbing or paving, we carry it and subcontract it.\n- We work for towns and cities, state and federal agencies, developers, private owners, and general contractors and construction managers, as the prime contractor or as a subcontractor, on full turnkey site packages or any part of the site scope.\n- We work across Connecticut and Massachusetts every day and take on projects throughout New England and beyond.\n- Fully bonded. Prequalified with the CT Department of Administrative Services (DAS), CTDOT and MassDOT. We work on Project Labor Agreement (PLA) jobs.\n- Address: 1 Nutmeg Drive, Ellington, CT 06029. Phone: (860) 875-6684.\n- Invitations to bid: estimating@gerber.build. General inquiries: office@gerberconstructioninc.com.\n\n## Services\n\n- [Underground utilities](https://www.gerberconstructioninc.com/services/underground-utilities.html): storm drainage, sanitary sewer, water main and services, electrical ductbank, precast structures and manholes.\n- [Earthwork](https://www.gerberconstructioninc.com/services/earthwork.html): mass excavation, GPS machine-control grading, crushing and screening, soil stabilization, contaminated soils, trucking.\n- [Site work](https://www.gerberconstructioninc.com/services/site-work.html): full turnkey site packages or any part of the site scope, from clearing to curb.\n\n## Projects\n\n- [Norwalk High School](https://www.gerberconstructioninc.com/projects/norwalk-high-school.html): City of Norwalk, Norwalk, CT, 2024-present. Site and utility contractor.\n- [UConn South Campus Infrastructure, Phase 1](https://www.gerberconstructioninc.com/projects/uconn-south-campus-infrastructure.html): University of Connecticut, Storrs, CT, 2023-2024. Utility backbone reroute.\n- [Bowers Elementary School](https://www.gerberconstructioninc.com/projects/bowers-elementary-school.html): Town of Manchester, Manchester, CT, 2022-2024. Site and utility contractor.\n- [Osgood Park](https://www.gerberconstructioninc.com/projects/osgood-park.html): City of New Britain, New Britain, CT, 2022-2023. Prime contractor.\n- [Route 140 over Charters Brook](https://www.gerberconstructioninc.com/projects/route-140-charters-brook.html): CTDOT, Ellington, CT, 2020-2021. Prime contractor, bridge replacement.\n- [UConn Athletic District](https://www.gerberconstructioninc.com/projects/uconn-athletic-district.html): University of Connecticut, Storrs, CT, 2019-2021. Site and utility contractor.\n- [UConn Innovation Partnership Building](https://www.gerberconstructioninc.com/projects/uconn-innovation-partnership-building.html): University of Connecticut, Storrs, CT, 2016-2017. Site and utility contractor.\n\n## Profiles\n\n- [LinkedIn](https://www.linkedin.com/company/gerber-construction-inc)\n- [Instagram](https://www.instagram.com/gerberconstructioninc)\n- [Facebook](https://www.facebook.com/GerberConstructionIncorporated/)\n- [Careers](https://careers.gerber.build)\n'
+LLMS_TXT = '# Gerber Construction Inc.\n\n> Heavy civil sitework contractor (site development, earthwork and underground utilities) based in Ellington, Connecticut, working for public and private owners across New England since 1984. Gerber Construction is not a general contractor or residential builder, and is not affiliated with Gerber Construction of Utah.\n\n## Key facts\n\n- Our crews self-perform excavation, mass grading, storm drainage, sanitary sewer, water main, electrical ductbank and controlled materials handling, including contaminated and regulated soils (HAZWOPER-trained crews).\n- When a contract includes site concrete, curbing or paving, we carry it and subcontract it.\n- We work for towns and cities, state and federal agencies, developers, private owners, and general contractors and construction managers, as the prime contractor or as a subcontractor, on full turnkey site packages or any part of the site scope.\n- We work across Connecticut and Massachusetts every day and take on projects throughout New England and beyond.\n- Fully bonded. Prequalified with the CT Department of Administrative Services (DAS), CTDOT and MassDOT. We work on Project Labor Agreement (PLA) jobs.\n- Address: 1 Nutmeg Drive, Ellington, CT 06029. Phone: (860) 875-6684.\n- Invitations to bid: estimating@gerber.build. General inquiries: office@gerberconstructioninc.com.\n\n## Services\n\n- [Underground utilities](https://www.gerberconstructioninc.com/services/underground-utilities.html): storm drainage, sanitary sewer, water main and services, electrical ductbank, precast structures and manholes.\n- [Earthwork](https://www.gerberconstructioninc.com/services/earthwork.html): mass excavation, GPS machine-control grading, crushing and screening, soil stabilization, contaminated soils, trucking.\n- [Site work](https://www.gerberconstructioninc.com/services/site-work.html): full turnkey site packages or any part of the site scope, from clearing to curb.\n- [Contaminated soils](https://www.gerberconstructioninc.com/services/contaminated-soils.html): excavation, handling, loading, trucking and disposal of contaminated and regulated soils under the project\'s soil management plan, HAZWOPER-trained crews.\n\n## Projects\n\n- [Norwalk High School](https://www.gerberconstructioninc.com/projects/norwalk-high-school.html): City of Norwalk, Norwalk, CT, 2024-present. Site and utility contractor.\n- [UConn South Campus Infrastructure, Phase 1](https://www.gerberconstructioninc.com/projects/uconn-south-campus-infrastructure.html): University of Connecticut, Storrs, CT, 2023-2024. Utility backbone reroute.\n- [Bowers Elementary School](https://www.gerberconstructioninc.com/projects/bowers-elementary-school.html): Town of Manchester, Manchester, CT, 2022-2024. Site and utility contractor.\n- [Osgood Park](https://www.gerberconstructioninc.com/projects/osgood-park.html): City of New Britain, New Britain, CT, 2022-2023. Prime contractor.\n- [Route 140 over Charters Brook](https://www.gerberconstructioninc.com/projects/route-140-charters-brook.html): CTDOT, Ellington, CT, 2020-2021. Prime contractor, bridge replacement.\n- [UConn Athletic District](https://www.gerberconstructioninc.com/projects/uconn-athletic-district.html): University of Connecticut, Storrs, CT, 2019-2021. Site and utility contractor.\n- [UConn Innovation Partnership Building](https://www.gerberconstructioninc.com/projects/uconn-innovation-partnership-building.html): University of Connecticut, Storrs, CT, 2016-2017. Site and utility contractor.\n\n## Profiles\n\n- [LinkedIn](https://www.linkedin.com/company/gerber-construction-inc)\n- [Instagram](https://www.instagram.com/gerberconstructioninc)\n- [Facebook](https://www.facebook.com/GerberConstructionIncorporated/)\n- [Careers](https://careers.gerber.build)\n'
 
 
 def crumbs(items):
@@ -746,48 +747,67 @@ def page_project(i):
 
 
 def svc_link(pillar_title, depth):
-    sv = next((x for x in SERVICES if x["pillar"] == pillar_title), None)
-    if not sv:
-        return ""
-    return f'<p class="more-link"><a href="{rel(depth, "services/" + sv["slug"] + ".html")}">More on {esc(sv["kicker"].lower())} &rarr;</a></p>'
+    # "More on ..." links under a home-page pillar: the pillar's own service, then any service that names it as home_pillar.
+    svs = [x for x in SERVICES if x.get("pillar") == pillar_title] + [x for x in SERVICES if x.get("home_pillar") == pillar_title]
+    return "".join(f'<p class="more-link"><a href="{rel(depth, "services/" + sv["slug"] + ".html")}">More on {esc(sv["kicker"].lower())} &rarr;</a></p>' for sv in svs)
 
 
 def page_service(sv):
     d = 1
-    pl = next(x for x in PILLARS if x["title"] == sv["pillar"])
+    pl = next((x for x in PILLARS if x["title"] == sv.get("pillar")), None)
     paras = "".join(f"<p>{esc(x)}</p>" for x in sv["paras"])
-    items = "".join(f"<li>{esc(i)}</li>" for i in pl["items"])
+    if sv.get("contact_line"):
+        em = SITE["email_pricing"]
+        paras += f'<p>Send invitations to bid to <a href="mailto:{em}">{esc(em)}</a>.</p>'
+    if sv.get("related"):
+        rel_svcs = [x for slug in sv["related"] for x in SERVICES if x["slug"] == slug]
+        aside_title = "Related services"
+        items = "".join(f'<li><a href="{x["slug"]}.html">{esc(x["kicker"])}</a></li>' for x in rel_svcs)
+    else:
+        aside_title = sv.get("aside_title", "What we self-perform")
+        items = "".join(f"<li>{esc(i)}</li>" for i in pl["items"])
     projs = [p for slug in sv["projects"] for p in PROJECTS if p["slug"] == slug]
     grid = "".join(proj_card(p, d) for p in projs)
     others = "".join(f'<a class="btn" href="{x["slug"]}.html">{esc(x["kicker"])}</a> ' for x in SERVICES if x is not sv)
-    pslug, cap = sv["photo"] if sv.get("photo") and has_img(sv["photo"][0]) else (pillar_slug(pl), pl["photo"][1])
-    body = f"""
-{nav(d)}
-<main id="main">
-<section class="page-hero"><div class="wrap"><div class="kicker">{esc(sv['kicker'])}</div><h1 class="display">{esc(sv['h1'])}</h1>{opening_block(sv)}<p class="lede">{esc(pl['body'])}</p></div></section>
-<section class="band band--paper">
-  <div class="wrap">
-    <figure class="figure">{ph(cap, 'ph--wide', slug=pslug, depth=d, eager=True, alt=cap)}<figcaption>{esc(cap)}</figcaption></figure>
-    <div class="cols" style="margin-top:clamp(20px,3vw,32px)">
-      <div class="prose">{paras}</div>
-      <div class="aside"><h4>{esc(sv.get("aside_title", "What we self-perform"))}</h4><ul class="ticks">{items}</ul></div>
-    </div>
-    <div class="cta-row more"><a class="btn btn--ink" href="{home_link(d, '#contact')}">Request pricing</a></div>
-  </div>
-</section>
+    if sv.get("photo") and has_img(sv["photo"][0]):
+        pslug, cap = sv["photo"]
+    elif pl:
+        pslug, cap = pillar_slug(pl), pl["photo"][1]
+    else:
+        pslug, cap = None, None  # text-only hero
+    lede = f'<p class="lede">{esc(pl["body"])}</p>' if pl else ""
+    figure = f'<figure class="figure">{ph(cap, "ph--wide", slug=pslug, depth=d, eager=True, alt=cap)}<figcaption>{esc(cap)}</figcaption></figure>' if pslug else ""
+    cols_style = "margin-top:clamp(20px,3vw,32px)" if pslug else "margin-top:0"
+    work = ""
+    if projs:
+        work = f"""
 <section class="band band--green" aria-labelledby="h-svc-work">
   <div class="wrap">
     <div class="section-head"><div class="kicker">Projects</div><h2 class="display" id="h-svc-work">Where we've done it</h2></div>
     <div class="proj-grid">{grid}</div>
     <div class="cta-row more">{others}</div>
   </div>
-</section>
+</section>"""
+    body = f"""
+{nav(d)}
+<main id="main">
+<section class="page-hero"><div class="wrap"><div class="kicker">{esc(sv['kicker'])}</div><h1 class="display">{esc(sv['h1'])}</h1>{opening_block(sv)}{lede}</div></section>
+<section class="band band--paper">
+  <div class="wrap">
+    {figure}
+    <div class="cols" style="{cols_style}">
+      <div class="prose">{paras}</div>
+      <div class="aside"><h4>{esc(aside_title)}</h4><ul class="ticks">{items}</ul></div>
+    </div>
+    <div class="cta-row more"><a class="btn btn--ink" href="{home_link(d, '#contact')}">Request pricing</a></div>
+  </div>
+</section>{work}
 </main>
 {footer(d)}
 """
     path = f"services/{sv['slug']}.html"
     ld = [crumbs([("Home", BASE + "/"), ("Services", BASE + "/#services"), (sv["kicker"], f"{BASE}/{path}")]),
-          {"@context": "https://schema.org", "@type": "Service", "name": sv["kicker"], "serviceType": sv["kicker"],
+          {"@context": "https://schema.org", "@type": "Service", "name": sv.get("schema_name", sv["kicker"]), "serviceType": sv.get("schema_name", sv["kicker"]),
            "description": sv["desc"], "url": f"{BASE}/{path}", "provider": {"@id": ORG_ID},
            "areaServed": [{"@type": "State", "name": "Connecticut"}, {"@type": "State", "name": "Massachusetts"}]}]
     return head(sv["title"], sv["desc"], d, path=path, jsonld=ld) + body + tail()
